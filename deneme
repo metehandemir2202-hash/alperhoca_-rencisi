@@ -7,4 +7,4 @@ if word in meme_dict.keys():
     
 else:
     # Kelime eşleşmiyorsa ne yapmalıyız?
-    print("ne demek istediğini anlamadım")
+    print("ne demek istiyorsan düzgün söyle")
